@@ -207,5 +207,4 @@ iteration in a path that affects output.
 
 [MIT](LICENSE).
 
-Unless you state otherwise, any contribution you intentionally submit for
-inclusion in this crate is licensed as above, with no additional terms.
+New external contributions require the [Valeria Research Institute Exclusive Contributor Licence v2.0](https://github.com/valeria-org/.github/blob/464e2dd4a56d4b18e1152f6363aeb16cd93ad9ca/CLA.md). The crate remains MIT-licensed.
